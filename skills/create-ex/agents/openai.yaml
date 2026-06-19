@@ -1,0 +1,3 @@
+display_name: Create Ex Persona
+short_description: Create private local Codex persona skills from exported chats.
+default_prompt: Create a private persona profile, import exported chat material, and refresh evidence-based persona, memory, style, and manifest notes without exposing raw private data.

@@ -1,0 +1,3 @@
+[2026-01-01 22:01] person-a: hey, this is a fictional sample.
+[2026-01-01 22:02] user: thanks, this file is only for testing.
+[2026-01-01 22:03] person-a: keep private data outside the repo.

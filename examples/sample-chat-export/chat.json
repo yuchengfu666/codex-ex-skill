@@ -1,0 +1,17 @@
+[
+  {
+    "timestamp": "2026-01-01 22:01:00",
+    "sender": "person-a",
+    "text": "hey, this is a fictional sample."
+  },
+  {
+    "timestamp": "2026-01-01 22:02:00",
+    "sender": "user",
+    "text": "thanks, this file is only for testing."
+  },
+  {
+    "timestamp": "2026-01-01 22:03:00",
+    "sender": "person-a",
+    "text": "keep private data outside the repo."
+  }
+]

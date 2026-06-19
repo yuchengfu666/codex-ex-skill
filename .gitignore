@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local private persona data
+profiles/
+source-data/
+generated/import-*-inventory.json
+
+# Chat/database/media exports
+*.db
+*.sqlite
+*.sqlite3
+*.dat
+*.wal
+*.shm
+*.kvdb
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.mp3
+*.wav
+*.silk
+*.amr
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
