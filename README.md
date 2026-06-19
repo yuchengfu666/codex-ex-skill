@@ -72,6 +72,8 @@ style.md、manifest.json。不要暴露原始聊天内容。
 - [Privacy Checklist](docs/PRIVACY_CHECKLIST.en.md)
 - [故障排查](docs/TROUBLESHOOTING.zh-CN.md)
 - [Troubleshooting](docs/TROUBLESHOOTING.en.md)
+- [发布到 GitHub](docs/PUBLISHING.zh-CN.md)
+- [Publishing To GitHub](docs/PUBLISHING.en.md)
 
 ## Repository Safety / 仓库安全原则
 
